@@ -63,3 +63,10 @@ https://findit-campus-lost-and-found-portal-production.up.railway.app
 Developed as part of a Software Engineering CCA project.
 
 The idea behind FindIt is simple: make it easier for students to report, search for, and recover belongings within their campus.
+
+
+## Contributors
+
+## Contributors
+
+- **khushi** ([@khushi2006-lang](https://github.com/khushi2006-lang)) – README & setup documentation
