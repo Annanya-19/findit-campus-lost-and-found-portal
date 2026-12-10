@@ -9,7 +9,7 @@ A simple web-based platform that helps students report lost belongings, find ite
 ## About the Project
 Losing something on campus is quite common. It could be an ID card, wallet, set of keys, earphones, or even a notebook. Usually, students depend on word of mouth or class groups to find their missing belongings, which can make the process difficult.
 
-**FindIt** was developed to make this process easier by bringing lost and found reports together in one place.
+**FindIt** was developed to make this process easier by bringing lost and found reports together in one place,which is easier ti access.
 Students can report lost or found items, browse existing listings, search using keywords and filters, and submit claims for items they recognise. An admin can manage reported items and review submitted claims.
 ## Features
 ### Student Features
